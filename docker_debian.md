@@ -272,13 +272,13 @@ sudo docker stats
 
 ![[docker_stats.png]]
 
-* CONTAINER ID: Código único del contenedor.
-* NAME: Nombre del contenedor
-* CPU %: Porcentaje del consumo actual de procesador
-* MEM USAGE / LIMIT: Memoria usada por el contenedor y total de memoria instalada en el equipo.
-* MEM %: Porcentaje de memoria total consumida por el contenedor.
-* NET I/O: Uso de red del contenedor, I (input) descarga y O (output) subida.
-* BLOCK I/O: Cantidad de datos escritos (I) o leídos (O) del disco duro.
-* PIDS: Número total de hilos/procesos contabilizados en el sistema.
+* **CONTAINER ID:** Código único del contenedor.
+* **NAME:** Nombre del contenedor
+* **CPU %:** Porcentaje del consumo actual de procesador y por ejemplo puedes llegar a ver 335% de consumo en un contenedor, esto quiere decir que está usando 3,35 núcleos de CPU al 100%. En este momento qBitTorrent está consumiendo el 0.16% de 1 núcleo.
+* **MEM USAGE / LIMIT:** Memoria usada por el contenedor y total de memoria instalada en el equipo.
+* **MEM %:** Porcentaje de memoria total consumida por el contenedor.
+* **NET I/O:** Uso de red del contenedor, I (input) descarga y O (output) subida.
+* **BLOCK I/O:** Cantidad de datos escritos (I) o leídos (O) del disco duro.
+* **PIDS:** Número total de hilos/procesos contabilizados en el sistema.
 
 [[#Índice]]
