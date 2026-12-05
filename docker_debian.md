@@ -8,6 +8,7 @@
 [[#5. Comandos básicos]]
 [[#6. Ejemplo práctico crear un servidor web]]
 [[#7. Gestionar el servicio Docker]]
+[[#8. Monitorización en tiempo real de los contenedores]]
 
 ---
 ## 1. Introducción
@@ -192,6 +193,13 @@ docker rmi nginx
 
 La imagen no podrá eliminarse si todavía está siendo utilizada por algún contenedor.
 
+### Consultar Logs del servicio
+
+```bash
+docker logs nginx
+```
+Con este comando consultaremos los Logs del servicio instalado en un contenedor.
+
 [[#Índice]]
 
 ## 6. Ejemplo práctico: crear un servidor web
@@ -253,5 +261,24 @@ Algunos comandos útiles son:
 | `sudo systemctl restart docker` | Reinicia Docker. |
 | `sudo systemctl enable docker` | Configura Docker para iniciarse automáticamente. |
 | `sudo systemctl status docker` | Consulta su estado. |
+
+[[#Índice]]
+
+## 8. Monitorización en tiempo real de los contenedores
+
+```bash 
+sudo docker stats
+```
+
+![[docker_stats.png]]
+
+* CONTAINER ID: Código único del contenedor.
+* NAME: Nombre del contenedor
+* CPU %: Porcentaje del consumo actual de procesador
+* MEM USAGE / LIMIT: Memoria usada por el contenedor y total de memoria instalada en el equipo.
+* MEM %: Porcentaje de memoria total consumida por el contenedor.
+* NET I/O: Uso de red del contenedor, I (input) descarga y O (output) subida.
+* BLOCK I/O: Cantidad de datos escritos (I) o leídos (O) del disco duro.
+* PIDS: Número total de hilos/procesos contabilizados en el sistema.
 
 [[#Índice]]
