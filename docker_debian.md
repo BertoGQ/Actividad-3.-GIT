@@ -289,3 +289,9 @@ Esta documentación se ha elaborado utilizando Markdown.
 
 El control de versiones se realiza mediante Git
 y el repositorio remoto se encuentra alojado en GitHub.
+
+## Próximas mejoras
+
+*Como usaba Obsidian para hacer el Markdown el índice no funciona.
+*Corregir también el enlace a la imagen de la sección 8.
+*Revisar otros posibles problemas.
