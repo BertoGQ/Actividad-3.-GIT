@@ -295,3 +295,9 @@ y el repositorio remoto se encuentra alojado en GitHub.
 *Como usaba Obsidian para hacer el Markdown el índice no funciona.
 *Corregir también el enlace a la imagen de la sección 8.
 *Revisar otros posibles problemas.
+
+## Recomendaciones de seguridad
+
+- No usar root para ejecutar los contenedores, usar un usuario sin privilegios.
+- Usar imágenes oficiales y de fuentes reconocidas.
+- Usar una red diferentes para cada contenedor.
